@@ -1,0 +1,14 @@
+{
+  "name": "kkp-design-desktop",
+  "version": "1.0.0",
+  "description": "Coffee Shop Desktop App",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^38.0.0"
+  }
+}
