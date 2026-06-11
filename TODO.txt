@@ -1,0 +1,7 @@
+# TODO
+-'bikin manager'
+-'perbaikin yang rusak rusak, bug'
+-'revisi yang ga perlu'
+## Cara Jalankan
+- `npm start`
+
